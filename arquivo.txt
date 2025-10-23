@@ -1,1 +1,3 @@
 Primeira linha de conteúdo
+Segunda linha adicionada
+Terceira linha - alterando commit anterior
